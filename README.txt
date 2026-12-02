@@ -3,8 +3,8 @@ Maitri Bansal
 2024EE10232
 
 HOW TO RUN
-  chmod +x run_longAss.sh
-  ./run_longAss.sh
+  chmod +x run_SocialNet.sh
+  ./run_SocialNet.sh
 Then type commands (one per line) on stdin. Type EXIT to quit.
 
 COMMANDS
